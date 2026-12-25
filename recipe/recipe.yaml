@@ -1,5 +1,5 @@
 context:
-  version: "2.3.39"
+  version: "2.3.41"
 
 package:
   name: fastcore
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fastcore/fastcore-${{ version }}.tar.gz
-  sha256: ef75d8fe4e726eac586f4ced32f3c1a309efaaec4bca8f5d19440abd36c1e379
+  sha256: 2085fe2e2e27dda4ddec10922e4768360ac59760b834fdc6605b8fa5c62dc653
 
 build:
   number: 0
@@ -21,7 +21,7 @@ build:
 requirements:
   host:
     - python ${{ python_min }}.*
-    - setuptools >=64
+    - setuptools >=77
     - pip
   run:
     - python >=${{ python_min }}
