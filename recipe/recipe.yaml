@@ -1,5 +1,5 @@
 context:
-  version: "2.3.42"
+  version: "2.3.43"
 
 package:
   name: fastcore
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fastcore/fastcore-${{ version }}.tar.gz
-  sha256: 8c98a11d55b32c1b9fe2db2541b9f05d1a280b51c63376614654d894bba14d12
+  sha256: 4b8867426548c277f63c4bc600fb9eac08ac36f441bcd1836ccb6f1a33dae884
 
 build:
   number: 0
